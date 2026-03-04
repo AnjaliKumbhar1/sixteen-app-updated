@@ -4,7 +4,7 @@ const DisplayUsers = () => {
 
    const { data, error, loading } = useFetchData('https://jsonplaceholder.typicode.com/users')
 
-    if (error) return <h1 className="text-2xl text-red-500">{error}</h1>
+    if (error) return <h1 className="text-3xl text-red-500">{error}</h1>
     if (loading) return <h1 className="text-2xl text-green-500">Loading...</h1>
 
     return (
